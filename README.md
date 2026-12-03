@@ -97,3 +97,5 @@ You can even keep multiple test stacks available in parallel, by using different
 
 [![Build Status](https://github.com/xrowgmbh/eztika/actions/workflows/ci.yml/badge.svg)](https://github.com/xrowgmbh/eztika/actions/workflows/ci.yml)
 [![Code Coverage](https://codecov.io/gh/xrowgmbh/eztika/branch/main/graph/badge.svg)](https://codecov.io/gh/xrowgmbh/eztika/tree/master)
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.

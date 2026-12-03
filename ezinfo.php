@@ -33,7 +33,8 @@ class eZTikaInfo
     {
         return array(
             'Name' => "eZ Tika",
-            'Version' => "2.0.0",
+            'Version' => "2.0.1",
+            'Official status' => "Community Project",
             'Copyright' => "Copyright 2008-2022 Paul Borgermans",
             'Info_url' => "https://github.com/xrowgmbh/eztika",
             'License' => "GNU General Public License v2.0",
